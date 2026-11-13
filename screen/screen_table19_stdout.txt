@@ -1,0 +1,2 @@
+1 files -> /home/dan/Dropbox/AAA_METASCIENCE_OBSERVATORY/forensic_metascience_papers/rng_europepmc_screen/10.3390--brainsci16010083/PMC12838578-seizure-prediction-sds/screen/out with 1 workers (GPU) (deep)
+[    8.4s] 1/1 clean=1

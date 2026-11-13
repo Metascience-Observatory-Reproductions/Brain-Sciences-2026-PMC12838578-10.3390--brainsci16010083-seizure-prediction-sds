@@ -1,0 +1,35 @@
+table,dataset,row,Prediction Methods,Detection Methods,AUC (%),Sen (%),FPR/h,Sig. (%),Params(M),Model Size (MB)
+Table 3,CHB-MIT,1,CBAM-3D CNN-LSTM [39],SDCAE [9],98.40 ± 1.42,98.21 ± 2.02,0.03 ± 0.015,100%,0.060,0.24
+Table 3,CHB-MIT,2,CBAM-3D CNN-LSTM [39],CNN-LSTM-SAT [40],98.33 ± 1.77,97.94 ± 1.93,0.02 ± 0.014,100%,0.064,0.26
+Table 3,CHB-MIT,3,CBAM-3D CNN-LSTM [39],GTN [41],98.71 ± 1.64,98.45 ± 1.79,0.01 ± 0.005,100%,0.073,0.29
+Table 3,CHB-MIT,4,CBAM-3D CNN-LSTM [39],CNN-LSTM-Bilinear [10],98.55 ± 1.56,98.28 ± 2.11,0.02 ± 0.009,100%,0.068,0.27
+Table 3,CHB-MIT,5,Gatformer [7],SDCAE [9],98.46 ± 1.29,97.85 ± 1.64,0.02 ± 0.013,100%,0.071,0.28
+Table 3,CHB-MIT,6,Gatformer [7],CNN-LSTM-SAT [40],98.77 ± 1.29,98.50 ± 1.79,0.01 ± 0.005,100%,0.076,0.30
+Table 3,CHB-MIT,7,Gatformer [7],GTN [41],99.02 ± 1.23,98.55 ± 1.87,0.01 ± 0.004,100%,0.084,0.34
+Table 3,CHB-MIT,8,Gatformer [7],CNN-LSTM-Bilinear [10],98.88 ± 1.72,98.43 ± 1.96,0.01 ± 0.005,100%,0.081,0.32
+Table 3,CHB-MIT,9,GAT-TCN [6],SDCAE [9],97.95 ± 1.56,96.81 ± 2.29,0.04 ± 0.016,100%,0.066,0.26
+Table 3,CHB-MIT,10,GAT-TCN [6],CNN-LSTM-SAT [40],98.22 ± 1.62,97.40 ± 1.70,0.03 ± 0.014,100%,0.072,0.28
+Table 3,CHB-MIT,11,GAT-TCN [6],GTN [41],97.68 ± 1.21,96.55 ± 2.01,0.05 ± 0.019,100%,0.078,0.31
+Table 3,CHB-MIT,12,GAT-TCN [6],CNN-LSTM-Bilinear [10],98.11 ± 1.78,97.02 ± 2.09,0.04 ± 0.025,100%,0.074,0.30
+Table 3,CHB-MIT,13,Multidimensional Transformer & LSTM-GRU Fusion [8],SDCAE [9],99.31 ± 1.70,98.62 ± 1.55,0.02 ± 0.010,100%,0.079,0.32
+Table 3,CHB-MIT,14,Multidimensional Transformer & LSTM-GRU Fusion [8],CNN-LSTM-SAT [40],99.54 ± 1.33,98.71 ± 2.11,0.01 ± 0.006,100%,0.082,0.33
+Table 3,CHB-MIT,15,Multidimensional Transformer & LSTM-GRU Fusion [8],GTN [41],99.12 ± 1.31,98.37 ± 1.67,0.02 ± 0.012,100%,0.091,0.36
+Table 3,CHB-MIT,16,Multidimensional Transformer & LSTM-GRU Fusion [8],CNN-LSTM-Bilinear [10],99.43 ± 1.31,98.59 ± 1.57,0.01 ± 0.004,100%,0.086,0.34
+Table 3,CHB-MIT,Aver,,Aver,98.66,98.02,0.02,-,0.075,0.30
+Table 4,Siena,1,CBAM-3D CNN-LSTM [39],SDCAE [9],97.12 ± 1.65,96.83 ± 2.24,0.05 ± 0.035,100%,0.060,0.24
+Table 4,Siena,2,CBAM-3D CNN-LSTM [39],CNN-LSTM-SAT [40],97.30 ± 2.29,97.74 ± 1.91,0.03 ± 0.021,100%,0.064,0.26
+Table 4,Siena,3,CBAM-3D CNN-LSTM [39],GTN [41],96.95 ± 1.67,96.43 ± 2.98,0.02 ± 0.014,100%,0.073,0.29
+Table 4,Siena,4,CBAM-3D CNN-LSTM [39],CNN-LSTM-Bilinear [10],97.25 ± 1.81,96.98 ± 2.99,0.05 ± 0.028,100%,0.068,0.27
+Table 4,Siena,5,Gatformer [7],SDCAE [9],97.47 ± 1.93,97.18 ± 3.16,0.04 ± 0.013,100%,0.071,0.28
+Table 4,Siena,6,Gatformer [7],CNN-LSTM-SAT [40],97.68 ± 2.62,97.75 ± 2.34,0.03 ± 0.014,100%,0.076,0.31
+Table 4,Siena,7,Gatformer [7],GTN [41],98.21 ± 2.37,97.93 ± 3.14,0.04 ± 0.022,100%,0.084,0.34
+Table 4,Siena,8,Gatformer [7],CNN-LSTM-Bilinear [10],97.45 ± 2.20,97.54 ± 2.42,0.02 ± 0.011,100%,0.081,0.32
+Table 4,Siena,9,GAT-TCN [6],SDCAE [9],96.95 ± 1.54,96.62 ± 2.74,0.06 ± 0.033,100%,0.066,0.26
+Table 4,Siena,10,GAT-TCN [6],CNN-LSTM-SAT [40],97.11 ± 2.45,96.81 ± 1.92,0.04 ± 0.019,100%,0.072,0.28
+Table 4,Siena,11,GAT-TCN [6],GTN [41],96.76 ± 2.01,96.38 ± 3.06,0.05 ± 0.029,100%,0.078,0.31
+Table 4,Siena,12,GAT-TCN [6],CNN-LSTM-Bilinear [10],97.09 ± 2.54,96.77 ± 2.22,0.05 ± 0.024,100%,0.074,0.30
+Table 4,Siena,13,Multidimensional Transformer & LSTM-GRU Fusion [8],SDCAE [9],98.03 ± 1.83,97.97 ± 2.17,0.04 ± 0.021,100%,0.079,0.32
+Table 4,Siena,14,Multidimensional Transformer & LSTM-GRU Fusion [8],CNN-LSTM-SAT [40],98.97 ± 1.57,98.39 ± 1.81,0.02 ± 0.009,100%,0.082,0.33
+Table 4,Siena,15,Multidimensional Transformer & LSTM-GRU Fusion [8],GTN [41],98.12 ± 2.63,97.87 ± 2.56,0.04 ± 0.016,100%,0.091,0.35
+Table 4,Siena,16,Multidimensional Transformer & LSTM-GRU Fusion [8],CNN-LSTM-Bilinear [10],98.43 ± 1.79,98.29 ± 2.47,0.02 ± 0.015,100%,0.086,0.34
+Table 4,Siena,Aver,,Aver,97.56,97.34,0.04,-,0.075,0.30
